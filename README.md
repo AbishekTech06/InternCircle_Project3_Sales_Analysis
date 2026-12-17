@@ -10,6 +10,79 @@ This project answers four core business questions for management:
 3. **Customer Value & 80/20 Check:** How much revenue comes from the top 10% and top 20% of customers, and how do customer segments compare?
 4. **Actionable Recommendations:** Three specific, number-backed actions to grow revenue and retain top buyers.
 
+## Results
+
+Full executive summary: **[Read the 1-page Business Brief (PDF)](business_brief.pdf)**
+
+### Key Numbers
+
+| Metric | Result (from `sales_analysis.ipynb`) |
+| --- | --- |
+| Total 2025 Revenue | INR 13,881,502.63 (INR 138.82 Lakhs) |
+| Clean Orders | 4,982 (across 600 active customers; AOV INR 2,786) |
+| Best Month | Nov — INR 2,103,890 (21.04 L, 701 orders) |
+| Worst Month | Feb — INR 671,500 (6.71 L, 252 orders) |
+| Top Category | Electronics — INR 7,244,368.4 (52.2% of revenue, 976 orders) |
+| Top 10% Customers (60) | 42.3% of revenue (INR 5,872,002) |
+| Top 20% Customers (120) | 60.0% of revenue (INR 8,333,952) |
+
+### Charts
+
+#### Monthly Revenue Trend
+Revenue peaked during the festive season in November (INR 21.04 L) and hit its lowest point in February (INR 6.71 L).
+
+![Monthly revenue trend](charts/monthly_revenue_trend.png)
+
+#### Revenue by Category
+Electronics generated over half of total revenue (52.2%), while Fashion brought the highest number of orders (1,422).
+
+![Revenue by category](charts/category_revenue.png)
+
+#### Monthly Revenue by Category
+All five categories climbed sharply in October and November, led by Electronics and Home & Kitchen.
+
+![Month by category revenue heatmap](charts/month_category_heatmap.png)
+
+#### Customer Segments & 80/20 Pareto Check
+The top 10% VIP segment (10.0% of customers) brought 42.3% of revenue, whereas the bottom 50% brought 14.3%.
+
+![Customer share vs revenue share across segments](charts/customer_segments_pareto.png)
+
+### Monthly Revenue & Growth (%)
+
+| Month | Orders | Revenue | Revenue (Lakhs) | MoM Growth % |
+| --- | ---: | ---: | ---: | ---: |
+| Jan | 323 | INR 901,582 | 9.02 L | - |
+| Feb | 252 | INR 671,500 | 6.71 L | -25.5% |
+| Mar | 346 | INR 919,220 | 9.19 L | +36.9% |
+| Apr | 366 | INR 974,455 | 9.74 L | +6.0% |
+| May | 387 | INR 957,250 | 9.57 L | -1.8% |
+| Jun | 318 | INR 820,555 | 8.21 L | -14.3% |
+| Jul | 343 | INR 941,149 | 9.41 L | +14.7% |
+| Aug | 445 | INR 1,228,166 | 12.28 L | +30.5% |
+| Sep | 412 | INR 1,131,708 | 11.32 L | -7.9% |
+| Oct | 571 | INR 1,797,839 | 17.98 L | +58.9% |
+| Nov | 701 | INR 2,103,890 | 21.04 L | +17.0% |
+| Dec | 518 | INR 1,434,187 | 14.34 L | -31.8% |
+
+### Category Total, Average & Order Count
+
+| Category | Total Revenue (INR) | Avg Order Value (INR) | Order Count | Revenue Share | Order Share |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Electronics | 7,244,368.4 | 7,422.5 | 976 | 52.2% | 19.6% |
+| Home & Kitchen | 3,163,905.0 | 2,921.4 | 1,083 | 22.8% | 21.7% |
+| Fashion | 2,343,270.4 | 1,647.9 | 1,422 | 16.9% | 28.5% |
+| Beauty & Personal Care | 764,057.2 | 934.1 | 818 | 5.5% | 16.4% |
+| Books & Stationery | 365,901.5 | 535.7 | 683 | 2.6% | 13.7% |
+
+### Recommendations
+
+1. **Launch a VIP Loyalty & Retention Program for the Top 10%:** Give the top **60 customers** (who bring **42.3%** of revenue, averaging **INR 97,867/year** each across **26.6 orders**) early access to festive sales, free express shipping, and priority support. Keeping 90%+ of this group active protects over 40% of annual revenue.
+2. **Plan Inventory Around Oct–Nov and Run Off-Season Bundles in February:** Lock in Electronics and Home & Kitchen inventory ahead of **October–November** (**28.1%** of annual sales, **INR 3,901,729**), and launch targeted clearance bundles in **February** (currently our lowest month at **INR 671,500**) to lift off-peak revenue.
+3. **Cross-Sell High-Ticket Categories to Fashion Shoppers:** Use checkout bundles and post-purchase vouchers to encourage frequent **Fashion** buyers (**1,422 orders**, **28.5%** of traffic) to add **Electronics** (AOV **INR 7,423**) or **Home & Kitchen** (AOV **INR 2,921**) items, increasing spend among the bottom 50% segment (currently **4.0 orders/year**).
+
+For the non-technical executive summary, see **[business_brief.pdf](business_brief.pdf)**.
+
 ## Project Structure
 
 ```text
